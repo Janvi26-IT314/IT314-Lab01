@@ -1,1 +1,0 @@
-{"name":"Local: ppt1","url":"c:\\Users\\janvi\\Desktop\\C++ language\\ppt1.cpp","tests":[{"id":1769673865782,"input":"1\n3\n3 1 2","output":"5"},{"id":1769673891092,"input":"2\n2\n1000 9999\n2\n9999 1000","output":"1\n2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\janvi\\Desktop\\C++ language\\ppt1.cpp","group":"local","local":true}
